@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <!-- boostrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <!-- css link -->
+     <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div  style="height: 100vh; background-image: url('./images/strength.jpg'); background-size: cover; background-position: center;" 
+     class="d-flex justify-content-center align-items-center">">
+<div class="bg-black rounded-5 p-5 row ">
+<div class=" " >
+<div class="head-9">
+   <h1 class="cal-btn ">BMI CALCULATOR</h1> 
+</div>
+<form class="action" >
+ 
+
+    <div class="d-flex mt-4">
+        <h6 class="mt-2 me-5 text-light">AGE</h6>
+        <input  id="age" type="text" class="form-control " placeholder="">
+    </div>
+    
+    <div class="d-flex align-items-center mt-4">
+  <h6 class="me-3 text-light mb-0">GENDER</h6>
+
+  <div class="form-check me-3">
+    <input class="form-check-input" type="radio" name="gender" id="male" value="male">
+    <label class="form-check-label text-light" for="male">Male</label>
+  </div>
+
+  <div class="form-check">
+    <input class="form-check-input" type="radio" name="gender" id="female" value="female">
+    <label class="form-check-label text-light" for="female">Female</label>
+  </div>
+</div>
+
+         <div class="d-flex mt-4">
+        <h6 class="mt-2 me-4 text-light">HEIGHT</h6>
+        <input alert-light id="height" type="text" class="form-control " placeholder="">
+    </div> 
+
+
+        <div class="d-flex mt-4 text-light mb-4">
+        <h6 class="mt-2 me-4">WEIGHT</h6>
+        <input  id="weight" type="text" class="form-control " placeholder="">
+    </div>
+<div class="btn-5">
+            <button onclick="calculateBMI()" type="button" class="btn btn-light  ms-5 mt-1 rounded-3 fw-bolder">CHECK</button>
+            <div id="result"  class=" restt text-black fs-5 font-bold text-center mt-2"></div>
+
+    
+</div>    
+            </div>
+</form>
+</div>
+
+</div>
+</div>    
+</body>
+<script>
+  function calculateBMI() {
+  const height = parseFloat(document.getElementById('height').value);
+  const weight = parseFloat(document.getElementById('weight').value);
+  const age = parseInt(document.getElementById('age').value);
+  const genderElements = document.getElementsByName('gender');
+  let gender = '';
+
+  // Get selected gender
+  for (let elem of genderElements) {
+    if (elem.checked) {
+      gender = elem.value;
+      break;
+    }
+  }
+
+  const result = document.getElementById('result');
+
+  // Basic validation
+  if (!height || !weight || height <= 0 || weight <= 0 || !age || !gender) {
+    result.innerHTML = `<span class="alert text-danger alert-light text-dnger  me-3">Please enter valid data.</span>`;
+    return;
+  }
+
+  // BMI calculation
+  const heightInMeters = height / 100;
+  const bmi = (weight / (heightInMeters ** 2)).toFixed(2);
+
+  let category = '';
+  if (bmi < 18.5) {
+    category = "Underweight";
+  } else if (bmi < 25) {
+    category = "Normal weight";
+  } else if (bmi < 30) {
+    category = "Overweight";
+  } else {
+    category = "Obese";
+  }
+
+  // Show result
+  result.innerHTML = `
+    <div class="alert text-black alert-light mt-3">
+      Gender: <strong>${gender}</strong><br>
+      Age: <strong>${age}</strong><br>
+      Your BMI is <strong>${bmi}</strong> (<em>${category}</em>)
+    </div>`;
+}
+
+</script>
+
+</html>

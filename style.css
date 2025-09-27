@@ -1,0 +1,140 @@
+#navbarNav{
+   display: flex;
+   justify-content: center;
+   font-weight: bold;
+     font-family: "Oswald", sans-serif;
+
+}
+.head{
+  font-family: "Oswald", sans-serif;
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+  margin-top: 150px;
+font-size: 15px;
+color: black;
+
+
+}
+
+.head-2{
+      font-family: "Oswald", sans-serif;
+  display: flex;
+  justify-content: center;
+  margin-top: 0px;
+  font-size: 180px;
+  color: black;
+  line-height: 90%;
+  font-weight: bolder;
+  letter-spacing: 0;
+}
+
+.logo{
+    font-size: 50px;
+      font-family: "Oswald", sans-serif;
+color: black;
+font-weight: bolder;
+}
+
+
+.gridd{
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  height: 100vh;
+    border-radius: 15px; 
+width: 100%;
+margin-bottom: 40px;
+  
+}
+
+.head-3{
+        font-family: "Oswald", sans-serif;
+ font-size: 140px;
+  color: rgb(255, 255, 255);
+  position:absolute;
+    line-height: 100%;
+  font-weight: bolder;
+  margin-top: 15%;
+  letter-spacing: 5px;
+}
+
+
+.head-4{
+font-family: "Oswald", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  margin-top: 0px;
+font-size: 30px;
+color: black;
+line-height: 20px;
+}
+
+.head-5{
+font-family: "Oswald", sans-serif;
+  display: flex;
+  justify-content: center;
+  /* font-weight: bold; */
+  margin-top: 30px;
+font-size: 11px;
+color: black;
+}
+
+.diso{
+  font-family: "Oswald", sans-serif;
+  font-weight: bold;
+margin-top: 50px;
+}
+
+.gridd2{
+  display: flex;
+  justify-content: center;
+    margin-top: 30px;
+  /* height: 100vh; */
+    border-radius: 15px; 
+      height: 100vh;
+}
+
+.head-7{
+       font-family: "Oswald", sans-serif;
+ font-size: 39px;
+  color: rgb(255, 255, 255);
+  position:absolute;
+    /* line-height: 100%; */
+  font-weight: bolder;
+  margin-top: 18%;
+  margin-right: 55%;
+  /* letter-spacing: 5px; */
+  margin-left: 50%;
+  margin-bottom: 100px;
+}
+.btn{
+  position: absolute;
+  margin-top: 18%;
+  margin-left: 70%;
+}
+
+
+
+.cal-btn{
+  font-size: 40px;
+       font-family: "Oswald", sans-serif;
+       font-weight: bolder;
+       color: rgb(255, 255, 255);
+       
+}
+
+.btn-5{
+  margin-bottom: 50px;
+  margin-left: 25%;
+}
+
+.alert{
+         font-family: "Oswald", sans-serif;
+         font-size: 14px;
+         color: black;
+         font-weight: bold;
+
+} 
